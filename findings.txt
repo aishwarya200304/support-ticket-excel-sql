@@ -1,0 +1,32 @@
+Total tickets: 120
+Date range: 2026-11-01 to 2026-11-30
+Average resolution time: 17.1 hours
+
+By category:
+  POS/Ordering      38 tickets (31.7%)  avg 15.5h  within 24h: 30/38
+  Network           19 tickets (15.8%)  avg 21.2h  within 24h: 11/19
+  Hardware          18 tickets (15.0%)  avg 23.9h  within 24h: 13/18
+  Password/Access   17 tickets (14.2%)  avg 6.4h  within 24h: 17/17
+  Software          16 tickets (13.3%)  avg 24.7h  within 24h: 10/16
+  Email/Outlook     12 tickets (10.0%)  avg 10.5h  within 24h: 11/12
+
+By priority:
+  Medium            66 tickets (55.0%)  avg 13.4h  within 24h: 55/66
+  Low               36 tickets (30.0%)  avg 30.8h  within 24h: 19/36
+  High              18 tickets (15.0%)  avg 3.4h  within 24h: 18/18
+
+By channel:
+  Phone             54 tickets (45.0%)  avg 16.0h  within 24h: 43/54
+  Email             47 tickets (39.2%)  avg 18.4h  within 24h: 36/47
+  Portal            19 tickets (15.8%)  avg 17.0h  within 24h: 13/19
+
+By weekday:
+  Monday     24 tickets
+  Tuesday    23 tickets
+  Wednesday  14 tickets
+  Thursday   31 tickets
+  Friday     19 tickets
+  Saturday   4 tickets
+  Sunday     5 tickets
+
+Resolved within 24 hours: 92 of 120 (76.7%)
